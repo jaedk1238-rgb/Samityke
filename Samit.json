@@ -1,0 +1,16 @@
+{
+  "showDialog": false,
+  "lottieAnimationUrl": "https://raw.githubusercontent.com/devrobinop/Inapp-update/refs/heads/main/Animation.json",
+  "title": "Welcome Back!",
+  "message": "\n\n ScarFall is Giving ban Directly using Discord!.\\nPlease don't kill like hackers,Play Safe 10-15 kill get win.\\n Join Telegram For More Updates!!",
+  "isCancelable": false,
+  "positiveButton": {
+    "text": "Join",
+    "action": "OPEN_URL",
+    "actionUrl": "https://t.me/ScarfallModz_Org"
+  },
+  "negativeButton": {
+    "text": "Later",
+    "action": "DISMISS"
+  }
+}
